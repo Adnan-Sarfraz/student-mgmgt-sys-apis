@@ -1,0 +1,23 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Temp files
+*.tmp
+*.log
+
+# Publish output
+publish/
+out/
+
+# Environment secret configuration
+appsettings.Development.json
